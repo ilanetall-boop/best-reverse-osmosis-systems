@@ -1009,6 +1009,16 @@
       "minutes": 15,
       "date": "2026-11-29",
       "featured": true
+    },
+    {
+      "slug": "reverse-osmosis-air-gap-faucet-explained",
+      "title": "RO Air Gap Faucets: What That Extra Hole in the Sink Actually Does",
+      "description": "Tank-fed systems default to the air-gap faucet style plumbing codes were built around; tankless, pump-driven systems typically don't. What the extra hole actually solves, and when a system is built without one.",
+      "category": "Guide",
+      "hero": "hero-reverse-osmosis-air-gap-faucet-explained",
+      "minutes": 14,
+      "date": "2026-11-30",
+      "featured": true
     }
   ]
 }
