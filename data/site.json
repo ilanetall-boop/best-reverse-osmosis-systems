@@ -1039,6 +1039,16 @@
       "minutes": 12,
       "date": "2026-12-02",
       "featured": true
+    },
+    {
+      "slug": "apec-extra-filters-x-suffix-explained",
+      "title": "APEC's 'X' Suffix: What ROES-50X and ROES-PH75X Actually Add Over the Plain Version",
+      "description": "APEC names some listings with a trailing X and the phrase 'Extra Filters.' Lined up against the plain ROES-PH75 it's built from, the X version is a checkable claim, not just a longer title.",
+      "category": "Buying advice",
+      "hero": "hero-apec-extra-filters-x-suffix-explained",
+      "minutes": 13,
+      "date": "2026-12-03",
+      "featured": true
     }
   ]
 }
