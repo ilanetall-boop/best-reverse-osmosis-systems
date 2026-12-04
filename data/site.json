@@ -1049,6 +1049,16 @@
       "minutes": 13,
       "date": "2026-12-03",
       "featured": true
+    },
+    {
+      "slug": "waterdrop-g6-compact-line-600-vs-800-gpd",
+      "title": "Waterdrop's Compact G6 Line Jumps to 800 GPD: Does the Small Footprint Survive the Upgrade",
+      "description": "The G6A6 built its name on an ultra-compact 600 GPD case. The G6A8 pushes the same design to 800 GPD, checked against a standard-footprint 800 GPD tankless system to see whether the extra output cost the compact body anything.",
+      "category": "Comparison",
+      "hero": "hero-waterdrop-g6-compact-line-600-vs-800-gpd",
+      "minutes": 12,
+      "date": "2026-12-04",
+      "featured": true
     }
   ]
 }
