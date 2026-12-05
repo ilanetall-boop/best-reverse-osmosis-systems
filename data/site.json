@@ -1059,6 +1059,16 @@
       "minutes": 12,
       "date": "2026-12-04",
       "featured": true
+    },
+    {
+      "slug": "frizzlife-600gpd-smart-led-listing-compared",
+      "title": "Frizzlife's 600 GPD System Also Comes in Two Listings: TAM3 and the Smart LED 'N' Version",
+      "description": "Frizzlife already doubles up its 800 and 1000 GPD listings. The 600 GPD tier gets the same treatment — a TAM3 version and a Smart LED Faucet 'N' version — checked against the 800 GPD N listing to see if the suffix means the same upgrade at every capacity.",
+      "category": "Comparison",
+      "hero": "hero-frizzlife-600gpd-smart-led-listing-compared",
+      "minutes": 15,
+      "date": "2026-12-05",
+      "featured": true
     }
   ]
 }
