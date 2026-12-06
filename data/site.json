@@ -1069,6 +1069,16 @@
       "minutes": 15,
       "date": "2026-12-05",
       "featured": true
+    },
+    {
+      "slug": "replacement-filter-set-does-it-include-the-membrane",
+      "title": "Does a 'Replacement Filter Set' Include the Membrane? Three Listings, Three Different Answers",
+      "description": "Express Water's six-piece set names the membrane in its own bullet points. APEC's 'Pre-Filter Set' is explicit that it isn't included. SimPure's set states its membrane's GPD rating outright. The word 'set' alone tells you nothing.",
+      "category": "Buying advice",
+      "hero": "hero-replacement-filter-set-does-it-include-the-membrane",
+      "minutes": 11,
+      "date": "2026-12-06",
+      "featured": true
     }
   ]
 }
