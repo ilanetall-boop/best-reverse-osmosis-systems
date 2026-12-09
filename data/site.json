@@ -1099,6 +1099,16 @@
       "minutes": 12,
       "date": "2026-12-08",
       "featured": true
+    },
+    {
+      "slug": "aquasana-clean-water-machine-is-it-reverse-osmosis",
+      "title": "Aquasana's Clean Water Machine Says It Won't Reduce TDS. So Why Is It Sold Next to RO Systems?",
+      "description": "Aquasana's Max-Flow and High-Flow Clean Water Machine cartridges state outright that they don't lower TDS — because they're high-flow carbon and Claryum filtration, not reverse osmosis. What that actually removes, and what Aquasana's own whole-home RO and UV system costs if dissolved solids are the point.",
+      "category": "Honest take",
+      "hero": "hero-aquasana-clean-water-machine-is-it-reverse-osmosis",
+      "minutes": 13,
+      "date": "2026-12-09",
+      "featured": true
     }
   ]
 }
