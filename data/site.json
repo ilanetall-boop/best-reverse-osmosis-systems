@@ -1119,6 +1119,16 @@
       "minutes": 13,
       "date": "2026-12-13",
       "featured": true
+    },
+    {
+      "slug": "ispring-booster-pump-100-vs-200-gpd-compared",
+      "title": "iSpring's Booster-Pump Systems at 100 GPD and 200 GPD: What Doubling the Rating Actually Buys",
+      "description": "Four iSpring systems share the same pressurized booster-pump design across two capacity tiers, with and without UV. Lined up side by side, the jump from 100 to 200 GPD costs less than the UV stage does.",
+      "category": "Buying guide",
+      "hero": "hero-ispring-booster-pump-100-vs-200-gpd-compared",
+      "minutes": 14,
+      "date": "2026-12-14",
+      "featured": true
     }
   ]
 }
