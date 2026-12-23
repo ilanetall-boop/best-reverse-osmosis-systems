@@ -1149,6 +1149,16 @@
       "minutes": 15,
       "date": "2026-12-22",
       "featured": true
+    },
+    {
+      "slug": "best-reverse-osmosis-systems-for-pfas-forever-chemicals",
+      "title": "Best Reverse Osmosis Systems for PFAS (\"Forever Chemicals\")",
+      "description": "A picks list limited to systems whose own listings cite PFAS reduction by name, not just a boilerplate \"1,000+ contaminants\" line.",
+      "category": "Picks",
+      "hero": "hero-best-reverse-osmosis-systems-for-pfas-forever-chemicals",
+      "minutes": 15,
+      "date": "2026-12-23",
+      "featured": true
     }
   ]
 }
