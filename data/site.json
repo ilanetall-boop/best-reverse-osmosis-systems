@@ -1169,6 +1169,16 @@
       "minutes": 15,
       "date": "2026-12-24",
       "featured": true
+    },
+    {
+      "slug": "best-under-sink-reverse-osmosis-systems",
+      "title": "The Best Under-Sink Reverse Osmosis Systems",
+      "description": "The mirror of the catalog's countertop flagship list: an overall roundup for the install type most buyers actually end up with, not restricted to one niche feature.",
+      "category": "Roundup",
+      "hero": "hero-best-under-sink-reverse-osmosis-systems",
+      "minutes": 13,
+      "date": "2026-12-25",
+      "featured": true
     }
   ]
 }
