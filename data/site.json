@@ -1189,6 +1189,16 @@
       "minutes": 13,
       "date": "2026-12-26",
       "featured": true
+    },
+    {
+      "slug": "reverse-osmosis-vs-water-softener",
+      "title": "Reverse Osmosis vs. Water Softener: Which One Actually Solves Your Problem",
+      "description": "They get searched as if they're alternatives, but they treat different problems — one is for drinking-water contaminants, the other is for whole-house hardness and scale.",
+      "category": "Guide",
+      "hero": "hero-reverse-osmosis-vs-water-softener",
+      "minutes": 14,
+      "date": "2026-12-27",
+      "featured": true
     }
   ]
 }
