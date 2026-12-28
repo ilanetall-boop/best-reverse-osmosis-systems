@@ -1199,6 +1199,16 @@
       "minutes": 14,
       "date": "2026-12-27",
       "featured": true
+    },
+    {
+      "slug": "reverse-osmosis-vs-pitcher-filters-brita-zerowater",
+      "title": "Reverse Osmosis vs. Pitcher Filters: When a Countertop Unit Is Worth the Upgrade",
+      "description": "Pitcher filters and RO systems both claim \"better-tasting water,\" but they're not removing the same things, or at the same rate.",
+      "category": "Guide",
+      "hero": "hero-reverse-osmosis-vs-pitcher-filters-brita-zerowater",
+      "minutes": 13,
+      "date": "2026-12-28",
+      "featured": true
     }
   ]
 }
