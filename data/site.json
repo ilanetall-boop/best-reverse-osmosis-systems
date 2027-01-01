@@ -1239,6 +1239,16 @@
       "minutes": 14,
       "date": "2026-12-31",
       "featured": true
+    },
+    {
+      "slug": "do-you-need-a-whole-house-reverse-osmosis-system",
+      "title": "Do You Actually Need a Whole-House Reverse Osmosis System?",
+      "description": "A common search with an uncommon answer: true membrane RO sized for an entire home's flow rate is not a realistic residential product. What actually solves the problem instead.",
+      "category": "Honest take",
+      "hero": "hero-do-you-need-a-whole-house-reverse-osmosis-system",
+      "minutes": 13,
+      "date": "2027-01-01",
+      "featured": true
     }
   ]
 }
